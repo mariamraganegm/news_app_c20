@@ -1,5 +1,9 @@
 # news_app
 
+
+https://github.com/user-attachments/assets/a371eadf-b461-4869-b100-aef24c04902f
+
+
 A new Flutter project.
 
 ## Getting Started
